@@ -11030,4 +11030,27 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 		rating: 3,
 		num: -139,
 	},
+	syzygy: {
+		// The count lives on pokemon.m because the ability state resets whenever the ability restarts, which the Planet Orb's forme change does on every switch-in.
+		onStart(pokemon) {
+			if (pokemon.m.planets) return;
+			pokemon.m.planets = 1;
+			this.add('-activate', pokemon, 'ability: Syzygy');
+		},
+		onResidualOrder: 28,
+		onResidualSubOrder: 2,
+		onResidual(pokemon) {
+			const planets = pokemon.m.planets || 1;
+			if (!pokemon.activeTurns || planets >= 8) return;
+			pokemon.m.planets = planets + 1;
+			this.add('-activate', pokemon, 'ability: Syzygy');
+		},
+		onModifyDamage(damage, source, target, move) {
+			return this.chainModify([100 + 5 * (source.m.planets || 1), 100]);
+		},
+		flags: {},
+		name: "Syzygy",
+		rating: 4,
+		num: -140,
+	},
 };

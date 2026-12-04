@@ -9577,4 +9577,25 @@ export const Items: import("../sim/dex-items").ItemDataTable = {
 		itemUser: ["Regigigas"],
 		num: -57,
 	},
+	planetorb: {
+		name: "Planet Orb",
+		spritenum: 390,
+		onSwitchInPriority: -1,
+		onSwitchIn(pokemon) {
+			if (
+				pokemon.isActive &&
+				pokemon.baseSpecies.name === "Regigigas" &&
+				!pokemon.transformed
+			) {
+				pokemon.formeChange("Regigigas-Primal", this.effect, true);
+			}
+		},
+		onTakeItem(item, source) {
+			if (source.baseSpecies.baseSpecies === "Regigigas") return false;
+			return true;
+		},
+		itemUser: ["Regigigas"],
+		isPrimalOrb: true,
+		num: -58,
+	},
 };

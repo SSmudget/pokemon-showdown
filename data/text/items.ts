@@ -2800,4 +2800,8 @@ export const ItemsText: { [id: IDEntry]: ItemText } = {
 		name: "Grassy Stinger",
 		shortDesc: "If held by a Silent Sting, its Titan Buster is Grass type.",
 	},
+	planetorb: {
+		name: "Planet Orb",
+		shortDesc: "If held by a Regigigas, this item triggers its Primal Reversion in battle.",
+	},
 };
