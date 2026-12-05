@@ -92,7 +92,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		'Thundurus-Therian', 'Torkoal-Delta', 'Ursaluna-Bloodmoon', 'Urshifu', 'Urshifu-Flash-Strike', 'Uxie-Delta', 'Vikavolt-Bond', 'Volcarona', 'Walking Wake', 'Whirling Abyss', 'Xerneas', 'Xurkitree', 'Yveltal',
 		'Zacian', 'Zamazenta', 'Zekrom', 'Zoroark-Hisui', 'Zygarde-50%',
 		'Arena Trap', 'Moody', 'Shadow Tag', 'Power Construct', 'Usurped', 'Marvel', 
-		'Eevium Z', 'Damp Rock', 'Icy Rock', 'Razor Fang', 'King\'s Rock', 'Regicore', /*'Planet Orb'*///uncomment when we actually add planet orb,
+		'Eevium Z', 'Damp Rock', 'Icy Rock', 'Razor Fang', 'King\'s Rock', 'Regicore', 'Planet Orb'
 		'Quick Wit + Weather Ball', 
 		'Quick Wit + Terrain Pulse',
 		//delta lucario's bond form will be banned as soon as its implemented. -"smughetgh h
