@@ -2965,4 +2965,10 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		desc: "This Pokemon's type changes to the type of the move it is about to use. This effect comes after all effects that change a move's type. Once per switch-in.",
 		shortDesc: "This Pokemon's type changes to the type of the move it is using. Once per switch-in.",
 	},
+	syzygy: {
+		name: "Syzygy",
+		desc: "This Pokemon starts with one planet and gains one at the end of each turn it is active, up to eight. Each planet increases the damage of this Pokemon's moves by 5%. Switching out keeps the planets.",
+		shortDesc: "Gains a planet each turn, up to 8. Each planet: moves deal 5% more damage. Kept on switch.",
+		activate: "  [POKEMON] gained a planet!",
+	},
 };

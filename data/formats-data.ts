@@ -8009,4 +8009,8 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 		tier: "OU",
 		natDexTier: "A-",
 	},
+	regigigasprimal: {
+		tier: "UU",
+		natDexTier: "A-",
+	},
 };
