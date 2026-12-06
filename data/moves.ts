@@ -28581,6 +28581,7 @@ export const Moves: import("../sim/dex-moves").MoveDataTable = {
 		pp: 10,
 		priority: 0,
 		flags: {protect: 1, mirror: 1, metronome: 1, bullet: 1},
+		overrideDefensiveStat: "def",
 		multihit: 7,
 		target: "normal",
 		type: "Ice",

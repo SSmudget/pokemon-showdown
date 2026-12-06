@@ -11069,15 +11069,14 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 				source.formeChange("Lucario-Delta-Aura", this.effect, true);
 			}
 		},
-			//how the fuck do you even make a multistrike move not cancel after a miss... damn you invin and your ambitious pokemon design!
-			//reserved for the cryorb rush buff
+			//effect coded into battle-actions.ts/hitStepMoveLoop#L969
 			flags: {},
 			name: "Aura Bond",
 			rating: 4,
 			num: -141,
 	},
 	gracebond: {
-		onSourceDamagingHit(damage, defender, attacker, move) {
+		onAfterMove(attacker, defender, move) {
 			if (move.id === 'quadrakick' && (
 					(attacker.species.id === "blazikendelta" &&
 						attacker.ability === "gracebond")) &&
@@ -11093,8 +11092,8 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 				}
 			},
 		onSourceTryAddVolatile(status, target, source, sourceEffect) {
-			if (status.id === "confusion" && this.activeMove?.name === 'Quadra Kick') {
-				source.battle.boost({spe: length}, source);
+			if (status.id === "confusion" && this.activeMove?.name === 'Quadra Kick' && source.species.name === "Blaziken-Delta-Grace") {
+				source.battle.boost({spe: 1}, source);
 			}
 		},
 			flags: {},
