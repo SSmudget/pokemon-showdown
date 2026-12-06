@@ -85,9 +85,9 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		'Eternatus', 'Etherion', 'Flutter Mane', 'Flygon-Mega', 'Garchomp', 'Garchomp-Delta', 'Genesect', 'Gengar-Mega', 'Giratina', 'Giratina-Origin', 'Goolossal', 'Gouging Fire', 'Greninja-Delta-Ash',
 		'Greninja-Mega', 'Groudon', 'Ho-Oh', 'Hoopa-Delta', 'Hoopa-Delta-Unbound', 'Hoopa-Omega', 'Hoopa-Omega-Unbound', 'Iron Bundle', 'Iron Moon', 'Iron Storm', 'Iron Pilot', 'Iron Revival', 'Iron Shades',
 		'Kangaskhan-Mega', 'Kartana', 'Keldeo-Delta-Mega', 'Komala', 'Kyogre', 'Koraidon', 'Kyurem', 'Kyurem-Black', 'Kyurem-Original', 'Kyurem-White', 'Landorus-Incarnate', 'Lilligant-Hisui', 'Lopunny-Delta',
-		'Lucario-Mega', 'Lucario-Mega-Z', 'Lugia', 'Lunala', 'Magearna', 'Magirigus', 'Malevorus', 'Malevorus-Therian', 'Manaphy', 'Marshadow', 'Meloetta-Delta', 'Meloetta-Omega', 'Meowscarada-Delta', 'Metagross-Mega',
-		'Mewthree', 'Mewtwo', 'Miraidon', 'Musharna-Unbound', 'Naganadel', 'Necromauser-Mega', 'Necrozma-Dusk-Mane', 'Necrozma-Dawn-Wings', 'Ninetales-Alola', 'Ogerpon', 'Palkia', 'Palkia-Origin',
-		'Pheromosa', 'Porygon Z', 'Radiant Moon', 'Raging Bolt', 'Raichu-Mega-X', 'Raichu-Mega-Y', 'Rayquaza', 'Reshiram', 'Rising Phoenix', 'Salamence-Mega', 'Savage Scar', 'Shaymin-Delta-Sky',
+		'Lucario-Delta-Bond', 'Lucario-Mega', 'Lucario-Mega-Z', 'Lugia', 'Lunala', 'Magearna', 'Magirigus', 'Malevorus', 'Malevorus-Therian', 'Manaphy', 'Marshadow', 'Meloetta-Delta', 'Meloetta-Omega',
+		'Meowscarada-Delta', 'Metagross-Mega', 'Mewthree', 'Mewtwo', 'Miraidon', 'Musharna-Unbound', 'Naganadel', 'Necromauser-Mega', 'Necrozma-Dusk-Mane', 'Necrozma-Dawn-Wings', 'Ninetales-Alola', 'Ogerpon', 
+		'Palkia', 'Palkia-Origin', 'Pheromosa', 'Porygon Z', 'Radiant Moon', 'Raging Bolt', 'Raichu-Mega-X', 'Raichu-Mega-Y', 'Rayquaza', 'Reshiram', 'Rising Phoenix', 'Salamence-Mega', 'Savage Scar', 'Shaymin-Delta-Sky',
 		'Shaymin-Sky', 'Silvally', 'Solgaleo', 'Spectrier', 'Spiritomb-Unbound', 'Staraptor-Mega', 'Striding Sun', 'Tangled-Time', 'Tapu Kehe', 'Tapu Koko', 'Tapu Lele', 'Terapagos', 'Terapagos-ATOM',
 		'Thundurus-Therian', 'Torkoal-Delta', 'Ursaluna-Bloodmoon', 'Urshifu', 'Urshifu-Flash-Strike', 'Uxie-Delta', 'Vikavolt-Bond', 'Volcarona', 'Walking Wake', 'Whirling Abyss', 'Xerneas', 'Xurkitree', 'Yveltal',
 		'Zacian', 'Zamazenta', 'Zekrom', 'Zoroark-Hisui', 'Zygarde-50%',
@@ -95,7 +95,7 @@ export const Formats: import('../sim/dex-formats').FormatList = [
 		'Eevium Z', 'Damp Rock', 'Icy Rock', 'Razor Fang', 'King\'s Rock', 'Regicore', 'Planet Orb',
 		'Quick Wit + Weather Ball', 
 		'Quick Wit + Terrain Pulse',
-		//delta lucario's bond form will be banned as soon as its implemented. -"smughetgh h
+
 	],
 	restricted: ['Acupressure', 'Beak Blast', 'Belly Drum', 'Bite of Winter', 'Bolt Beak', 'Boomburst', 'Botanize', 'Ceaseless Edge', 'Chatter', 'Clangorous Soul', 'Coffee Splatter', 'Dire Claw', 'Divine Volley',
 		'Double Iron Bash', 'Dragon Energy', 'Electrify', 'Electro Shot', 'Enflame', 'Esper Wing', 'Extreme Speed', 'Fatal Elegy', 'Fillet Away', 'Final Gambit', 'Fishious Rend', 'Flash Fist',
