@@ -162,6 +162,11 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Autonomous Blade",
 		shortDesc: "This Pokemon's slicing moves hit twice. The second hit has its damage quartered.",
 	},
+	aurabond: {
+		name: "Aura Bond",
+		desc: "After KOing a Pokemon, if this Pokemon is Lucario-Delta, it transforms into Lucario-Delta-Aura. While in the Aura form, Cryorb Rush will not fail after missing, continuing onto the next hit until all 7 hits have been attempted.",
+		shortDesc: "After KOing a Pokemon: becomes Lucario-Delta-Aura. Cryorb Rush: continues after miss."
+	},
 	auraguard: {
 		name: "Aura Guard",
 		shortDesc: "This Pokemon receives 1/2 damage from contact moves.",
@@ -885,6 +890,11 @@ export const AbilitiesText: { [id: IDEntry]: AbilityText } = {
 		name: "Gorilla Tactics",
 		desc: "This Pokemon's Attack is multiplied by 1.5, but it can only select the first move it executes. These effects are prevented while this Pokemon is Dynamaxed.",
 		shortDesc: "This Pokemon's Attack is 1.5x, but it can only select the first move it executes.",
+	},
+	gracebond: {
+		name: "Grace Bond",
+		desc: "Upon landing Quadra Kick, if this Pokemon is Blaziken-Delta, it transforms into Blaziken-Delta Grace. Quadra Kick's power increases to 25, and increases the user's speed by one stage if it confuses the target.",
+		shortDesc: "Used Quadra Kick: Become Blaziken-Delta-Grace. Quadra Kick: 25 BP, +Spe on confuse.",
 	},
 	grasspelt: {
 		name: "Grass Pelt",

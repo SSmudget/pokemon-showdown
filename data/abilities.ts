@@ -11053,4 +11053,52 @@ export const Abilities: import("../sim/dex-abilities").AbilityDataTable = {
 		rating: 4,
 		num: -140,
 	},
+	aurabond: {
+		onSourceAfterFaint(length, target, source, effect) {
+			if (effect?.effectType !== "Move") {
+				return;
+			}
+			if (
+				(source.species.id === "lucariodelta" &&
+						source.ability === "aurabond") &&
+				source.hp &&
+				!source.transformed &&
+				source.side.foePokemonLeft()
+			) {
+				this.add("-activate", source, "ability: Aura Bond");
+				source.formeChange("Lucario-Delta-Aura", this.effect, true);
+			}
+		},
+			//effect coded into battle-actions.ts/hitStepMoveLoop#L969
+			flags: {},
+			name: "Aura Bond",
+			rating: 4,
+			num: -141,
+	},
+	gracebond: {
+		onAfterMove(attacker, defender, move) {
+			if (move.id === 'quadrakick' && (
+					(attacker.species.id === "blazikendelta" &&
+						attacker.ability === "gracebond")) &&
+				attacker.hp &&
+				!attacker.transformed) {	
+				this.add('-activate', attacker, 'ability: Grace Bond');
+				attacker.formeChange('Blaziken-Delta-Grace', this.effect, true);
+			}
+		},
+		onModifyMove(move, attacker) {
+			if (move.id === 'quadrakick' && attacker.species.name === 'Blaziken-Delta-Grace' && !attacker.transformed) {
+				move.basePower = 25;
+				}
+			},
+		onSourceTryAddVolatile(status, target, source, sourceEffect) {
+			if (status.id === "confusion" && this.activeMove?.name === 'Quadra Kick' && source.species.name === "Blaziken-Delta-Grace") {
+				source.battle.boost({spe: 1}, source);
+			}
+		},
+			flags: {},
+			name: "Grace Bond",
+			rating: 4,
+			num: -142,
+	},
 };

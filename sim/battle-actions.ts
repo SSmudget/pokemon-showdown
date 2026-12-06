@@ -918,7 +918,7 @@ export class BattleActions {
 		let targetsCopy: (Pokemon | false | null)[] = targets.slice(0);
 		let hit: number;
 		for (hit = 1; hit <= targetHits; hit++) {
-			if (damage.includes(false)) break;
+			if (damage.includes(false)) break; 
 			if (hit > 1 && pokemon.status === 'slp' && (!isSleepUsable || this.battle.gen === 4)) break;
 			if (targets.every(target => !target?.hp)) break;
 			move.hit = hit;
@@ -965,7 +965,15 @@ export class BattleActions {
 				accuracy = this.battle.runEvent('ModifyAccuracy', target, pokemon, move, accuracy);
 				if (!move.alwaysHit) {
 					accuracy = this.battle.runEvent('Accuracy', target, pokemon, move, accuracy);
-					if (accuracy !== true && !this.battle.randomChance(accuracy, 100)) break;
+					if ((accuracy !== true && !this.battle.randomChance(accuracy, 100))){ 
+						if (pokemon.species.name === 'Lucario-Delta-Aura' && move.id === 'cryorbrush'){
+						this.battle.hint("Miss!");
+						targetHits--;
+						hit--;
+						continue;
+						} 
+						break;
+					}
 				}
 			}
 
