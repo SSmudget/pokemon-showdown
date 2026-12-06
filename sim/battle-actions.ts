@@ -918,7 +918,7 @@ export class BattleActions {
 		let targetsCopy: (Pokemon | false | null)[] = targets.slice(0);
 		let hit: number;
 		for (hit = 1; hit <= targetHits; hit++) {
-			if (damage.includes(false)) break;
+			//if (damage.includes(false)) break; //testing for cryoball thingie
 			if (hit > 1 && pokemon.status === 'slp' && (!isSleepUsable || this.battle.gen === 4)) break;
 			if (targets.every(target => !target?.hp)) break;
 			move.hit = hit;

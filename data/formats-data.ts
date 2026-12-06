@@ -8011,6 +8011,6 @@ export const FormatsData: import('../sim/dex-species').SpeciesFormatsDataTable =
 	},
 	regigigasprimal: {
 		tier: "UU",
-		natDexTier: "A-",
+		natDexTier: "Uber",
 	},
 };
